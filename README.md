@@ -1,59 +1,28 @@
-<h1 align="center">Hi 👋, I'm Hussein Elgammal</h1>
-<h3 align="center">A passionate Software Engineer from Egypt</h3>
-<img align="right" alt="img" width="400px" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" />
+<img src="img/hero.svg" width="100%" alt="Hi, I'm Hussein. Senior Software Engineer for AI automation and SaaS.">
 
-- 📝 I regularly write articles on [Hashnode](https://hashnode.com/@husseinelgammal)
+<p align="center"><b>Follow me</b></p>
 
-- 💬 Ask me about **ruby, ruby on rails, or let's just have a small tech talk**
-
-- 📫 How to reach me **husseinelgammal24@gmail.com**
-
-- 📄 Know about my experiences [My Experiences](https://drive.google.com/file/d/1VKXqK9xZsb9kyIV6xpXTEbtBl5sZGRcS/view?usp=sharing)
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/husseinelgammal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="husseinelgammal" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/husseinelgammal24" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="husseinelgammal24" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/sivx" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="sivx" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/sivx" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="sivx" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://x.com/Husein_Elgamal"><img src="https://img.shields.io/badge/-%20-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" height="36"></a>
+  <a href="https://www.linkedin.com/in/husseinelgammal/"><img src="assets/linkedin.svg" alt="LinkedIn" height="36"></a>
+  <a href="https://github.com/hussein-elgammal"><img src="https://img.shields.io/badge/-%20-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" height="36"></a>
+  <a href="https://www.youtube.com/@husseinElgammal24"><img src="https://img.shields.io/badge/-%20-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" height="36"></a>
+  <a href="https://hashnode.com/@husseinelgammal"><img src="https://img.shields.io/badge/-%20-2962FF?style=for-the-badge&logo=hashnode&logoColor=white" alt="Hashnode" height="36"></a>
+  <a href="https://www.upwork.com/freelancers/~01f66f9f526e3b1ded"><img src="https://img.shields.io/badge/-%20-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" height="36"></a>
+  <a href="https://leetcode.com/u/sivx/"><img src="https://img.shields.io/badge/-%20-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" height="36"></a>
+  <a href="https://codeforces.com/profile/sivx"><img src="https://img.shields.io/badge/-%20-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" height="36"></a>
+  <a href="mailto:husseinelgammal24@gmail.com"><img src="https://img.shields.io/badge/-%20-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" height="36"></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
+<img src="img/stats.svg" width="100%" alt="My GitHub numbers">
 
-![Ruby](https://img.shields.io/badge/-Ruby-red?style=flat-square&logo=ruby)
-![Rails](https://img.shields.io/badge/-Rails-gray?style=flat-square&logo=rubyonrails)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql)
-![MySQL](https://img.shields.io/badge/-MySQL-gray?style=flat-square&logo=mysql)
-![Redis](https://img.shields.io/badge/-Redis-gray?style=flat-square&logo=redis)
-![Sidekiq](https://img.shields.io/badge/-Sidekiq-red?style=flat-square&logo=sidekiq)
-![Shopify](https://img.shields.io/badge/-Shopify-96bf48?style=flat-square&logo=shopify)
-![GraphQL](https://img.shields.io/badge/-GraphQL-e535ab?style=flat-square&logo=graphql)
-![Docker](https://img.shields.io/badge/-Docker-black?style=flat-square&logo=docker)
-![AWS](https://img.shields.io/badge/Amazon%20AWS-232F3E?style=flat-square&logo=amazon-aws)
-![Heroku](https://img.shields.io/badge/-Heroku-430098?style=flat-square&logo=heroku)
-![Git](https://img.shields.io/badge/-Git-black?style=flat-square&logo=git)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github)
-![Linux](https://img.shields.io/badge/-Linux-gray?style=flat-square&logo=linux)
-![Ubuntu](https://img.shields.io/badge/-Ubuntu-gray?style=flat-square&logo=ubuntu)
-![Manjaro](https://img.shields.io/badge/-Manjaro-gray?style=flat-square&logo=manjaro)
-![macOS](https://img.shields.io/badge/-macOS-gray?style=flat-square&logo=apple)
-![C](https://img.shields.io/badge/-C-00599C?style=flat-square&logo=c)
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus)
-![Python](https://img.shields.io/badge/-Python-black?style=flat-square&logo=python)
-![Java](https://img.shields.io/badge/-Java-red?style=flat-square&logo=java)
-![JavaScript](https://img.shields.io/badge/-JavaScript-gray?style=flat-square&logo=javascript)
-![HTML5](https://img.shields.io/badge/-HTML5-orange?style=flat-square&logo=html5)
-![CSS3](https://img.shields.io/badge/-CSS3-blue?style=flat-square&logo=css3)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-7952B3?style=flat-square&logo=bootstrap)
-![Terraform](https://img.shields.io/badge/-Terraform-5c4ee5?style=flat-square&logo=terraform)
-![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter)
-![Dart](https://img.shields.io/badge/-Dart-0175C2?style=flat-square&logo=dart)
-![Docker](https://img.shields.io/badge/-Docker-gray?style=flat-square&logo=docker)
+<p>
+  <a href="https://www.linkedin.com/in/husseinelgammal/"><img src="img/follow-li.svg" width="49%" alt="Follow on LinkedIn"></a>
+  <a href="https://x.com/Husein_Elgamal"><img src="img/follow-x.svg" width="49%" alt="Follow on X"></a>
+</p>
 
-<img
-    src="https://komarev.com/ghpvc/?username=husseinhesham24&label=Profile%20views&color=0e75b6&style=flat"
-    alt="Profile views"
-    style="vertical-align: middle;"
-  />
+<img src="img/heatmap.svg" width="100%" alt="Contributions per day, last 6 months">
+<img src="img/months.svg" width="100%" alt="Contributions per month, last 12 months">
+<img src="img/terminal.svg" width="100%" alt="whoami and what I'm doing now">
 
-![pacman_gif](https://github.com/husseinhesham24/husseinhesham24/blob/output/pacman-contribution-graph-dark.svg)
+<img src="img/stack.svg" width="100%" alt="Tech stack">
