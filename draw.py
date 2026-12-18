@@ -126,8 +126,8 @@ write("months", svg(1200, 352, b, f"Contributions per month over the last 12 mon
 # ---------- terminal ----------
 L = [("$", "whoami", True, AC), ("hussein elgammal  ·  senior software engineer  ·  programmer", None, True, FG),
      ("I build systems people depend on: warehouses, field sales, integrations.", None, False, "#b8c3c6"), None,
-     ("$", "now", True, AC), ("at ILLA since Oct 2024, led the WMS that replaced Infor CloudSuite SCE-WM", None, False, "#b8c3c6"),
-     ("live in 3 warehouses, building Loadout on the side (coming soon)", None, False, "#b8c3c6"), None,
+     ("$", "now", True, AC), ("at ILLA since Oct 2024, shipping systems for warehouses and field sales", None, False, "#b8c3c6"),
+     ("building Loadout on the side (coming soon)", None, False, "#b8c3c6"), None,
      ("$", "ask-me-about", True, AC), ("ruby on rails, integrations, mobile backends, cloud, ai agents", None, False, "#b8c3c6")]
 b = f'<rect x="24" y="24" width="1152" height="{70+len(L)*34}" rx="14" fill="#101416" stroke="{BD}"/>'
 b += ''.join(f'<circle cx="{50+i*20}" cy="52" r="6" fill="{c}"/>' for i, c in enumerate(["#ff6b6b", "#3a444a", AC]))
@@ -142,7 +142,7 @@ for n, row in enumerate(L):
     y += 34
 b += f'<rect class="bl" x="64" y="{y-14}" width="10" height="20" fill="{AC}"/>'
 H = 70 + len(L) * 34 + 48
-write("terminal", svg(1200, H, b, "whoami: Hussein Elgammal, senior software engineer. Now at ILLA, led the WMS live in 3 warehouses, building Loadout."))
+write("terminal", svg(1200, H, b, "whoami: Hussein Elgammal, senior software engineer. Now at ILLA, building Loadout."))
 
 # ---------- stack ----------
 G = [("languages", "ruby · javascript · typescript · python · go · java · c++ · sql"), ("backend + frontend", "rails · node · graphql · react · hotwire · shopify · sidekiq"),
