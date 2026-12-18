@@ -23,6 +23,6 @@
 
 <img src="img/heatmap.svg" width="100%" alt="Contributions per day, last 6 months">
 <img src="img/months.svg" width="100%" alt="Contributions per month, last 12 months">
-<img src="img/terminal.svg" width="100%" alt="whoami and what I'm doing now">
+<img src="img/terminal.svg?v=2" width="100%" alt="whoami and what I'm doing now">
 
 <img src="img/stack.svg" width="100%" alt="Tech stack">
