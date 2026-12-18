@@ -1,4 +1,4 @@
-<img src="img/hero.svg" width="100%" alt="Hi, I'm Hussein. Senior Software Engineer for AI automation and SaaS.">
+<a href="https://hussein-elgammal.github.io/"><img src="img/hero.svg" width="100%" alt="Hi, I'm Hussein. Senior Software Engineer for AI automation and SaaS."></a>
 
 <p align="center"><b>Follow me</b></p>
 
